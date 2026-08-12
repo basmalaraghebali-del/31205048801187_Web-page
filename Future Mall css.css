@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(163, 182, 189);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(117, 9, 9);
+}
+
+.logo {
+    width: 200px;
+}
+
+nav {
+    background-color: rgb(164, 182, 187);
+    padding: 15px;
+    margin-top: 20px;
+}
+
+nav a {
+    margin-right: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+li {
+    margin-bottom: 30px;
+}
+
+li img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.btn {
+    text-decoration: none;
+    font-weight: bold;
+}
